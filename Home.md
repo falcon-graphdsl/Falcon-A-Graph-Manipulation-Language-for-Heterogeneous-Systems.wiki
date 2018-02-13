@@ -14,10 +14,13 @@ mesh refinement, survey propagation and dynamic SSSP on GPU and multi-core CPU. 
 illustrate that the generated code performs close to the state-of-the-art hand-tuned implementations.
 
 Other Publications based on Falcon
+
 DH-Falcon: A Language for Large-Scale Graph Processing on Distributed Heterogeneous Systems. IEEE cluster 2017.
+
 http://ieeexplore.ieee.org/document/8048957/
 
 Large Scale Graph Processing in a Distributed Environment.  Euro-Par 2017: Parallel Processing Workshops-2017.
+
 https://link.springer.com/chapter/10.1007/978-3-319-75178-8_38.
 
 
